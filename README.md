@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou o Miguel 👋</h1>
 
 <p align="center">
-  <b>Estudante de Análise e Desenvolvimento de Sistemas</b> • Mauá/SP 🇧🇷<br>
+  <b>Formado Análise e Desenvolvimento de Sistemas</b> • Mauá/SP 🇧🇷<br>
   Em busca da minha primeira oportunidade em TI 🚀
 </p>
 
@@ -14,7 +14,7 @@
 
 ## 🧑‍💻 Sobre mim
 
-- 🎓 Cursando o último semestre de **ADS** na Escola SENAI Armando de Arruda Pereira
+- 🎓 Cursei **ADS** na Escola SENAI Armando de Arruda Pereira
 - 🔭 Desenvolvo projetos **web**, **mobile** e de **IoT**
 - 🌱 Estudando banco de dados, padrões de projeto e computação em nuvem
 - 📚 Leio documentação técnica em inglês
