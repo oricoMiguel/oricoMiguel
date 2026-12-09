@@ -4,7 +4,6 @@
 
 <p align="center">
   <b>Formado em Análise e Desenvolvimento de Sistemas</b> • Mauá/SP 🇧🇷<br>
-  Em busca da minha primeira oportunidade em TI 🚀
 </p>
 
 <p align="center">
@@ -63,9 +62,9 @@
 |---|---|---|
 | [**Kanban-Mobile**](https://github.com/oricoMiguel/Kanban-Mobile) | App Android de reposição de insumos para fábrica, com perfis de operador e logística e pedidos em tempo real | Java, Firebase |
 | [**Mawa**](https://github.com/oricoMiguel/Mawa) | Site de um salão real, projeto final do 1º semestre | HTML, CSS, JavaScript |
-| [**Mobile**](https://github.com/oricoMiguel/Mobile) | App mobile com navegação por abas, back-end e chatbot | Java |
-| [**Tela_Docentes**](https://github.com/oricoMiguel/Tela_Docentes) | Tela de docentes com foco em layout | CSS |
-| [**Meu-primeiro-site**](https://github.com/oricoMiguel/Meu-primeiro-site) | Onde tudo começou 😄 | HTML |
+| [**SERV+**](https://github.com/oricoMiguel/Mobile) | App mobile com navegação por abas, back-end e chatbot | Java |
+| [**Tela_Docentes**](https://github.com/oricoMiguel/Tela_Docentes) | Tela de docentes com foco em layout | CSS & HTML |
+| [**Meu-primeiro-site**](https://github.com/oricoMiguel/Meu-primeiro-site) | Onde tudo começou 😄 | HTML & CSS |
 
 ---
 
