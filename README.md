@@ -1,12 +1,14 @@
-<h1 align="center">Olá, eu sou o Miguel 👋</h1>
+<p align="center">
+  <img src="banner.png" alt="oi, eu sou o Miguel!" width="100%" />
+</p>
 
 <p align="center">
-  <b>Formado Análise e Desenvolvimento de Sistemas</b> • Mauá/SP 🇧🇷<br>
+  <b>Formado em Análise e Desenvolvimento de Sistemas</b> • Mauá/SP 🇧🇷<br>
   Em busca da minha primeira oportunidade em TI 🚀
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SENAI-São Caetano-E30613?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SENAI-S%C3%A3o%20Caetano-E30613?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Formatura-2026-2ea043?style=for-the-badge" />
 </p>
 
@@ -40,6 +42,7 @@
 **Banco de Dados, Infra e IoT**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS_IoT_Core-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
@@ -58,12 +61,13 @@
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
+| [**Kanban-Mobile**](https://github.com/oricoMiguel/Kanban-Mobile) | App Android de reposição de insumos para fábrica, com perfis de operador e logística e pedidos em tempo real | Java, Firebase |
 | [**Mawa**](https://github.com/oricoMiguel/Mawa) | Site de um salão real, projeto final do 1º semestre | HTML, CSS, JavaScript |
 | [**Mobile**](https://github.com/oricoMiguel/Mobile) | App mobile com navegação por abas, back-end e chatbot | Java |
-| [**Kanban-Mobile**](https://github.com/oricoMiguel/Kanban-Mobile) | Aplicativo de quadro Kanban em tempo real para mobile | Java |
 | [**Tela_Docentes**](https://github.com/oricoMiguel/Tela_Docentes) | Tela de docentes com foco em layout | CSS |
 | [**Meu-primeiro-site**](https://github.com/oricoMiguel/Meu-primeiro-site) | Onde tudo começou 😄 | HTML |
 
+---
 
 ## 📫 Vamos conversar?
 
@@ -75,5 +79,3 @@
     <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
-
-
