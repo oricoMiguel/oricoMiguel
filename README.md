@@ -8,7 +8,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/SENAI-S%C3%A3o%20Caetano-E30613?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Formatura-2026-2ea043?style=for-the-badge" />
 </p>
 
 ---
