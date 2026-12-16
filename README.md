@@ -16,7 +16,7 @@
 ## 🧑‍💻 Sobre mim
 
 - 🎓 Cursei **ADS** na Escola SENAI Armando de Arruda Pereira
-- 🔭 Desenvolvo projetos **web**, **mobile** e de **IoT** 
+- 🔭 Desenvolvo projetos em diferentes áreas da tecnologia e do desenvolvimento de software.
 - 🌱 Estudando banco de dados, padrões de projeto, linguagens de programação...
 - 💬 Bora trocar uma ideia sobre tecnologia!
 
