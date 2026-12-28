@@ -58,6 +58,7 @@
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
+| [**Task Manager**](https://github.com/oricoMiguel/java-task-manager) | Aplicação Full Stack de gerenciamento de tarefas, com CRUD, filtros e dashboard | Java, Spring Boot, React, MySQL, Docker |
 | [**Kanban-Mobile**](https://github.com/oricoMiguel/Kanban-Mobile) | App Android de reposição de insumos para fábrica, com perfis de operador e logística e pedidos em tempo real | Java, Firebase |
 | [**Mawa**](https://github.com/oricoMiguel/Mawa) | Site de um salão real, projeto final do 1º semestre | HTML, CSS, JavaScript |
 | [**SERV+**](https://github.com/oricoMiguel/Mobile) | App mobile com navegação por abas, back-end e chatbot | Java |
